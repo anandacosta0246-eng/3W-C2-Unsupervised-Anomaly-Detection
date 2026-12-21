@@ -1,0 +1,6 @@
+detector,detector_id,total_instance_events,observable_events,unobservable_events,detected_events,event_detection_rate_all,event_detection_rate_observable,confirmed_onsets_with_detection,mean_confirmed_delay_seconds,median_confirmed_delay_seconds,P90_confirmed_delay_seconds
+Isolation Forest,IF,175,175,0,134,0.7657142857142857,0.7657142857142857,11,1114.2727272727273,115.0,498.0
+LSTM Autoencoder,LSTM,175,175,0,175,1.0,1.0,13,38.61538461538461,44.0,48.8
+OCSVM,OCSVM,175,175,0,156,0.8914285714285715,0.8914285714285715,11,87.0,45.0,165.0
+PCA_SPE,PCA_SPE,175,175,0,164,0.9371428571428572,0.9371428571428572,12,10033.833333333334,61.5,45168.10000000001
+PCA_T2,PCA_T2,175,175,0,98,0.56,0.56,10,5241.3,121.0,6518.299999999983

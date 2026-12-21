@@ -1,0 +1,12 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+tensorflow
+joblib
+matplotlib
+seaborn
+requests
+tqdm
+ipython
+threadpoolctl
