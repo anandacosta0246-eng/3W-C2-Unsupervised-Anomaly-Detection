@@ -1,6 +1,6 @@
 # 3W C2 — Unsupervised anomaly detection in offshore wells
 
-**Ananda do Socorro Correa da Costa** · UFPA · PPG em Geofísica · PPGGF0123 · 2026.2 · Bloco C / C2
+**Ananda do Socorro Correa da Costa** · UFPA · CPGF - Programa de Pós-Graduação em Geofísica · PPGGF0123 · 2026.2 · Bloco C / C2
 
 ## Leia primeiro
 
